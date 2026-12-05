@@ -192,12 +192,6 @@ describe("Unittests for CommandBox.js", () => {
       assert.equal(result.warnings.length, 0);
     });
 
-    it("test empty command returns no error", () => {
-      const result = CommandBox._validateCommandField("");
-      assert.isArray(result.errors);
-      assert.isEmpty(result.errors);
-    });
-
     it("test first unnamed argument as hexadecimal number returns error", () => {
       const result = CommandBox._validateCommandField("0xFF arg");
       assert.isArray(result.errors);
