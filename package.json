@@ -8,7 +8,7 @@
   "type": "module",
   "devDependencies": {
     "@babel/core": "^8.1.5",
-    "@babel/preset-env": "^8.1.4",
+    "@babel/preset-env": "^8.1.5",
     "@babel/register": "^8.1.5",
     "chai": "^6.3.0",
     "eslint": "^10.16.0",
